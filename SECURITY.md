@@ -14,9 +14,9 @@ dashboard, and what does not.
   **Security** tab (private; only maintainers see it)
 
 This includes the parts of the installation chain that live outside the main
-repository: the Homebrew formula and how it is generated, and
-`get.shipwick.com`, which decides what `curl -fsSL https://get.shipwick.com | sh`
-downloads.
+repository: the Homebrew formula and how it is generated, the `shipwick/deploy`
+action, which handles a token of your server, and `get.shipwick.com`, which
+decides what `curl -fsSL https://get.shipwick.com | sh` downloads.
 
 You can expect an acknowledgement within 3 days and an assessment within 10. A
 fix is released before details are published, and you are credited in the
